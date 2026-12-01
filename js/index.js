@@ -17,7 +17,7 @@ const renderizarProductos = () => {
 
         // IMPORTANTE: la url de la imagen
         const img = document.createElement("img");
-        img.src = `../${producto.imagen}`;
+        img.src = producto.imagen;
         img.alt = producto.nombre;
 
         const titulo = document.createElement("h3");
