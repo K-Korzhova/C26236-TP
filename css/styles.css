@@ -51,7 +51,7 @@ h2 {
   margin: 3rem 0;
 }
 
-.btm {
+.btn {
   border: none;
   font-size: 1.6rem;
   font-weight: bold;
@@ -64,8 +64,16 @@ h2 {
   box-shadow: 0 4px 12px rgba(217, 37, 37, 0.35);
   transition: background-color 0.2s ease;
 }
-.btm:hover {
+.btn:hover {
   background-color: #b71c1c;
+}
+.btn-warning {
+  background-color: #1a1d20;
+  color: white;
+}
+
+.btn-warning:hover {
+  background-color: #000000;
 }
 header,
 footer {
@@ -273,6 +281,20 @@ footer {
 /* -------------------------------------------------------------------------- */
 /*                          CARRITO                                           */
 /* -------------------------------------------------------------------------- */
+#contenedor-carrito .card {
+  width: 18rem;
+}
+
+#contenedor-carrito .card img {
+  height: 14rem;
+}
+
+#acciones-carrito {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
 
 /* -------------------------------------------------------------------------- */
 /*                          MEDIA QUERIES                                     */

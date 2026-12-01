@@ -2,6 +2,10 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Servicios de asistencia en carretera. Paso de corriente, cambio de neumáticos, entrega de combustible, apertura de vehículos y diagnóstico rápido."
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
@@ -9,7 +13,7 @@
     />
     <!-- El ultimo que se va a enlanzar es el css, ya que si se enlaza antes de los otros archivos, no se aplicara el estilo a los elementos que se encuentran en los otros archivos. Se agrega a loultimo -->
     <link rel="stylesheet" href="./css/styles.css" />
-    <title>INICIO - PIT BOX Roadside Services</title>
+    <title>INICIO - PIT BOX Roadside Services | Asistencia en Carretera</title>
   </head>
   <body>
     <header>
@@ -23,7 +27,11 @@
         <ul>
           <li><a href="./index.html">Inicio</a></li>
           <li><a href="./pages/contacto.html">Contacto</a></li>
-          <li><a href="./pages/carrito.html">Carrito</a></li>
+          <li>
+            <a href="./pages/carrito.html">
+              Carrito (<span id="contador">0</span>)
+            </a>
+          </li>
         </ul>
       </nav>
     </header>
@@ -39,8 +47,8 @@
 
       <section>
         <h2 class="titulo-servicios text-secondary">Nuestros Servicios</h2>
-        <div class="servicios-contenedor">
-          <article class="card text-dark">
+        <div id="contenedor-productos" class="servicios-contenedor">
+          <!--<article class="card text-dark">
             <img src="./img/paso-de-corriente.png" alt="Paso de corriente" />
             <h3>Paso de corriente</h3>
             <p class="precio">$ 50.00</p>
@@ -81,7 +89,7 @@
             <h3>Diagnostico rápido por escaner o auxilio mecanico menor</h3>
             <p class="precio">$ 150.00</p>
             <button class="btm-agregar-carrito">Agregar al carrito</button>
-          </article>
+          </article> -->
         </div>
       </section>
     </main>
@@ -95,5 +103,6 @@
         </ul>
       </nav>
     </footer>
+    <script type="module" src="./js/index.js"></script>
   </body>
 </html>

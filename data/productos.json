@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nombre": "Paso de corriente",
+    "precio": 50,
+    "imagen": "img/paso-de-corriente.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Cambio de neumáticos",
+    "precio": 100,
+    "imagen": "img/cambio-de-neumaticos.png"
+  },
+  {
+    "id": 3,
+    "nombre": "Entrega de combustible",
+    "precio": 20,
+    "imagen": "img/entrega-de-combustible.png"
+  },
+  {
+    "id": 4,
+    "nombre": "Apertura de vehículos",
+    "precio": 50,
+    "imagen": "img/apertura-de-vehiculos.png"
+  },
+  {
+    "id": 5,
+    "nombre": "Diagnóstico rápido por escáner o auxilio mecánico menor",
+    "precio": 150,
+    "imagen": "img/diagnostico-rapido.png"
+  }
+]
